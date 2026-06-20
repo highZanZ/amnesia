@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "amnesia",
+  "description": "Turn your Claude Code history into a live, searchable HTML dashboard.",
+  "owner": {
+    "name": "highZanZ",
+    "url": "https://github.com/highZanZ"
+  },
+  "plugins": [
+    {
+      "name": "amnesia",
+      "description": "Your Claude Code history, finally worth remembering — one self-refreshing dashboard of every session.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

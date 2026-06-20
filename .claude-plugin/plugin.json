@@ -1,0 +1,19 @@
+{
+  "name": "amnesia",
+  "description": "Turn your Claude Code history into a live, searchable HTML dashboard. Every session — prompts, replies, tool calls, results — in one self-refreshing page.",
+  "version": "0.1.0",
+  "author": {
+    "name": "highZanZ",
+    "url": "https://github.com/highZanZ"
+  },
+  "homepage": "https://github.com/highZanZ/amnesia",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "history",
+    "dashboard",
+    "transcripts",
+    "powershell",
+    "windows"
+  ]
+}

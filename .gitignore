@@ -1,0 +1,13 @@
+# Generated dashboard output
+output/
+index.html
+*.tmp
+*.html.*.tmp
+
+# Stitch design source / scratch
+*.zip
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
